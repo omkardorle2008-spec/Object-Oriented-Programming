@@ -2,9 +2,10 @@
 
 **Topic:** Employee records — persistent file across sessions
 
-Planned; source code and output image have not been added yet.
+- Source: [`Assignment_14.cpp`](Assignment_14.cpp)
 
+## Output
 
----
+![Assignment 14 output](./Assignment_14.png)
 
 [Back to the repository assignment index](../README.md)
