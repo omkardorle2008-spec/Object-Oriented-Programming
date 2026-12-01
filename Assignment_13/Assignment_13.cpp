@@ -10,7 +10,7 @@ int main()
     float marks;
 
     // Writing student details into a file
-    ofstream file("student.txt", ios::app);
+    ofstream file("student.txt", ios::app);//class-ofstream file-obj 
 
     cout << "Enter Roll Number: ";
     cin >> roll;
@@ -48,3 +48,20 @@ int main()
     readFile.close();
     return 0;
 }
+
+/*Concept	In your program
+
+Header file for file handling	 #include <fstream>
+Writing stream class	         ofstream
+Reading stream class	         ifstream
+Writing object	                 file
+Reading object	                 readFile
+File name	                     student.txt
+File opening mode	             ios::app
+Integer variable	             roll
+String variable	                 name
+Float variable	                  marks
+Member function	                  close()
+Loop	while
+Input function                    g etline()
+*/
